@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffd1dc, #ff9eb5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* CARD */
+.card {
+  background: white;
+  width: 90%;
+  max-width: 360px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+  position: relative;
+  z-index: 2;
+}
+
+/* SLIDESHOW */
+.slideshow {
+  width: 100%;
+  height: 220px;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  background: #f3f3f3;
+}
+
+.slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: none;
+}
+
+.slideshow img.active {
+  display: block;
+}
+
+/* TEXT */
+.emoji {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  height: 50px;
+}
+
+button {
+  padding: 12px 24px;
+  border-radius: 25px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+#no {
+  background: #eaeaea;
+  color: #333;
+  position: absolute;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #777;
+}
+
+/* CELEBRATION */
+#celebrate {
+  display: none;
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+#celebrate img {
+  width: 220px;
+  border-radius: 20px;
+  margin-top: 15px;
+  animation: pop 0.8s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+/* PETALS */
+.petal {
+  position: fixed;
+  top: -20px;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="music" loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-love.mp3">
+</audio>
+
+<!-- MAIN CARD -->
+<div class="card" id="card">
+
+  <div class="slideshow">
+    <img src="https://scontent.facc1-1.fna.fbcdn.net/v/t39.30808-6/493045345_122234845964026818_7093432467001340511_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeGdEpBqqhQgepFKnmp_AwMBUxQO55CdS9dTFA7nkJ1L17wJmJiCPxn4tkc2A-J3B1dSOtEpHhdSzucuPJO-QPqb&_nc_ohc=tBSdZsCjFWYQ7kNvwF1rMjO&_nc_oc=AdnLabLOkF62bDqvGNcFjiXoSBgA39tdTxUtVroknz6BrIpLH82FfHlhDmMkkoAZqrE&_nc_zt=23&_nc_ht=scontent.facc1-1.fna&_nc_gid=dI6bDyI2pX-Ac5rLgCmaVQ&oh=00_AfvVqVMmu_bLUMIQonyc6uOcwiC0noYfeyJicpcQrSR7uw&oe=6986E673" class="active">
+    <img src="https://scontent.facc1-1.fna.fbcdn.net/v/t39.30808-6/448092706_122177683430026818_2051429722695925891_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeH7b_qC4ZKpeAUwPRJBoDCzKWkuBCpLizMpaS4EKkuLM-9alDIBMRMuEH93SqGQ6odlt5X83-O8sBJiif21IiPO&_nc_ohc=l1IwMUk1LJkQ7kNvwGoZBiJ&_nc_oc=AdkoY8fV4SmCSNnpU8W6wUaarZS2WsZAKn_Ayp3EOkotGSACfF1N6FDANiGM7N7H0k8&_nc_zt=23&_nc_ht=scontent.facc1-1.fna&_nc_gid=1tn5oGLMS6uYITjiPgXtNA&oh=00_Afs_z9TVOgTrsIoJ-aQQ1UFJtxqSff3PsJo1-MTpanJAcQ&oe=6986C1CE">
+    <img src="https://scontent.facc6-1.fna.fbcdn.net/v/t39.30808-6/489844740_122231887400026818_2435653775820322045_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeEOfAdA_bD1i8xZADbQET5akI97RIPNXkWQj3tEg81eRSqZmytkOBIb660WetUMnW74M7teH-bYK95TB-z3iGCB&_nc_ohc=7vbHEgQDLE0Q7kNvwFL_KYg&_nc_oc=AdkCdVsM8Ft9N6QNvT4aILeEuQoFfriHsGK1-nWCHXjDtk0GNaZMNhXOaSIzJeU8AII&_nc_zt=23&_nc_ht=scontent.facc6-1.fna&_nc_gid=C9IKJqce4eSAt5tOgwFjFA&oh=00_AfuFCSSEwSqDzYY14lMrMAy4VP8C-OL1hgUJukKIYWW9BQ&oe=6986BA2D">
+  </div>
+
+  <div class="emoji">🐱💖</div>
+
+  <h1>
+    <strong>ROSALINDA</strong><br>
+    will you be my Valentine?
+  </h1>
+
+  <div class="buttons">
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+  </div>
+
+  <div class="note">“No” seems a bit shy 😳</div>
+</div>
+
+<!-- CELEBRATION SCREEN -->
+<div id="celebrate">
+  <h2>Yayyyy😍❤️</h2>
+  <p>Happy Valentine’s Day my love 🌹</p>
+  <img src="https://scontent.facc1-1.fna.fbcdn.net/v/t39.30808-6/493045345_122234845964026818_7093432467001340511_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeGdEpBqqhQgepFKnmp_AwMBUxQO55CdS9dTFA7nkJ1L17wJmJiCPxn4tkc2A-J3B1dSOtEpHhdSzucuPJO-QPqb&_nc_ohc=tBSdZsCjFWYQ7kNvwF1rMjO&_nc_oc=AdnLabLOkF62bDqvGNcFjiXoSBgA39tdTxUtVroknz6BrIpLH82FfHlhDmMkkoAZqrE&_nc_zt=23&_nc_ht=scontent.facc1-1.fna&_nc_gid=dI6bDyI2pX-Ac5rLgCmaVQ&oh=00_AfvVqVMmu_bLUMIQonyc6uOcwiC0noYfeyJicpcQrSR7uw&oe=6986E673">
+</div>
+
+<script>
+// START MUSIC ON FIRST TAP (MOBILE SAFE)
+document.body.addEventListener('click', () => {
+  document.getElementById('music').play();
+}, { once: true });
+
+/* SLIDESHOW */
+const slides = document.querySelectorAll('.slideshow img');
+let index = 0;
+
+setInterval(() => {
+  slides[index].classList.remove('active');
+  index = (index + 1) % slides.length;
+  slides[index].classList.add('active');
+}, 1000);
+
+/* NO BUTTON RUNS AWAY */
+const noBtn = document.getElementById('no');
+
+function moveNo() {
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 100);
+  noBtn.style.left = x + 'px';
+  noBtn.style.top = y + 'px';
+}
+
+noBtn.addEventListener('mouseover', moveNo);
+noBtn.addEventListener('touchstart', moveNo);
+
+/* YES CLICK */
+document.getElementById('yes').onclick = () => {
+  document.getElementById('card').style.display = 'none';
+  document.getElementById('celebrate').style.display = 'block';
+  startPetals();
+};
+
+/* PETALS + HEARTS */
+function startPetals() {
+  setInterval(() => {
+    const petal = document.createElement('div');
+    petal.className = 'petal';
+    petal.innerHTML = Math.random() > 0.5 ? '🌸' : '❤️';
+    petal.style.left = Math.random() * 100 + 'vw';
+    petal.style.animationDuration = (Math.random() * 3 + 3) + 's';
+    document.body.appendChild(petal);
+
+    setTimeout(() => petal.remove(), 6000);
+  }, 250);
+}
+</script>
+
+</body>
+</html>
